@@ -1,0 +1,80 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="y7xJ6z8IE2HQJGy3C4kM">
+    <mxGraphModel dx="788" dy="516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="OvM0gRa7narC8T9ddJVc-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="API" vertex="1">
+          <mxGeometry height="300" width="100" x="230" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-3" parent="OvM0gRa7narC8T9ddJVc-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="45" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-13" parent="OvM0gRa7narC8T9ddJVc-1" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="45" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-14" edge="1" parent="OvM0gRa7narC8T9ddJVc-1" style="html=1;verticalAlign=bottom;startArrow=oval;endArrow=block;startSize=8;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" target="OvM0gRa7narC8T9ddJVc-13" value="Изменение статуса">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-70" y="185" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="DB" vertex="1">
+          <mxGeometry height="300" width="100" x="580" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-18" parent="OvM0gRa7narC8T9ddJVc-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="45" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-23" parent="OvM0gRa7narC8T9ddJVc-2" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="45" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-4" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=oval;endArrow=block;startSize=8;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" target="OvM0gRa7narC8T9ddJVc-3" value="Чтения заказов">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Cache" vertex="1">
+          <mxGeometry height="300" width="120" x="400" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-6" parent="OvM0gRa7narC8T9ddJVc-5" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="55" y="65" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-15" parent="OvM0gRa7narC8T9ddJVc-5" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="80" width="10" x="55" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-8" edge="1" parent="1" source="OvM0gRa7narC8T9ddJVc-6" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;" target="OvM0gRa7narC8T9ddJVc-3" value="Ответ из кэша">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="325" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-7" edge="1" parent="1" source="OvM0gRa7narC8T9ddJVc-3" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" target="OvM0gRa7narC8T9ddJVc-6" value="Запрос из кэша">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="325" y="260" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-16" edge="1" parent="1" source="OvM0gRa7narC8T9ddJVc-13" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" target="OvM0gRa7narC8T9ddJVc-15" value="Обновление кэша">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="375" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-19" edge="1" parent="1" source="OvM0gRa7narC8T9ddJVc-15" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;" target="OvM0gRa7narC8T9ddJVc-18" value="Обновление БД">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="595" y="415" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-24" edge="1" parent="1" source="OvM0gRa7narC8T9ddJVc-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;curved=0;" target="OvM0gRa7narC8T9ddJVc-23" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-25" connectable="0" parent="OvM0gRa7narC8T9ddJVc-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Обновление кэша" vertex="1">
+          <mxGeometry relative="1" x="-0.218" y="2" as="geometry">
+            <mxPoint x="21" y="-7" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="OvM0gRa7narC8T9ddJVc-17" edge="1" parent="1" source="OvM0gRa7narC8T9ddJVc-15" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;" target="OvM0gRa7narC8T9ddJVc-13" value="Успешный ответ">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="375" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
